@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'F.lli Schiano Bicicleta Electrica Montaña 29" Motor Central 80Nm MS29 | Bici Electrica MTB Batería Extraíble 20Ah 720Wh Display Con USB Negro'
-date: 2026-12-09 19:21:09
+date: 2026-12-11 07:50:22
 image: 'https://m.media-amazon.com/images/I/415aIRkgpbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
