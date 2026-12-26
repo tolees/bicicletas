@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Maxesla Linterna LED Alta Potencia Recargable Linterna con Batería Recargable Integrada 5 Modos Zoom Ajustable IP65 Soporte para Bicicleta'
-date: 2026-12-23 15:07:08
+date: 2026-12-25 11:53:08
 image: 'https://m.media-amazon.com/images/I/41zPSoiWQvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09DPM5W6S/?tag=tolees-21'
 descuento: '32.33'
-average: '17.600833333333402'
+average: '17.079230769230833'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
